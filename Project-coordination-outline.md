@@ -12,6 +12,8 @@ I would like to have a document that describes how:
 
 * commits and accepts are made
 
+* git flow recommendations
+
 * roles are assigned to project members
 
 And I would like the document to be maintained by repo owner
