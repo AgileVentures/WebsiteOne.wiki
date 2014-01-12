@@ -11,3 +11,9 @@ I would like to have a document that describes how:
 * tools are used to track project items
 
 * commits and accepts are made
+
+* roles are assigned to project members
+
+And I would like the document to be maintained by repo owner
+
+And I would like the document to be updated in pull requests
