@@ -16,4 +16,4 @@ I would like to have a document that describes how:
 
 And I would like the document to be maintained by repo owner
 
-And I would like the document to be updated in pull requests
+And I would like the document to be updated with pull requests from project members
