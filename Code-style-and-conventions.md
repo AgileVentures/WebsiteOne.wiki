@@ -8,6 +8,7 @@
 
 1.  Altering someone's code - be polite:
     * Discuss the issue with the author on skype (or by other means)
+    * Leave a comment in the code for the author, e.g. 'Consider refactoring using helper methods'
     * Leave a comment on altered lines in the commit, explaining the reasons for alterations
 
 2.  Comments in code:
