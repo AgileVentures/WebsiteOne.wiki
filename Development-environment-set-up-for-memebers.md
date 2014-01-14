@@ -10,3 +10,5 @@ See the following script https://gist.github.com/apelade/8203553 (this is made f
 * Mac
 
 * Capybara-webkit
+
+* Heroku deployment
