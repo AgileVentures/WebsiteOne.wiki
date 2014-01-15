@@ -14,4 +14,5 @@
 <li>And I would like the document to be updated with pull requests from project members</li> 
 </ul></font>
 
-1.  
+1.  Scrum meetings (AgileVenture Projects) are done twice a day: 10.00 UTC and 15.15 UTC
+2.  Scrum meetings (WebsiteOne) are done: TBD
