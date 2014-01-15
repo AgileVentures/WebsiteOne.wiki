@@ -1,7 +1,7 @@
 <font size="2" color="green"><ul>
   <li>In order to be familiar with mechanics of project coordination</li>
   <li>As a developer</li>
-  <li><<ul>I would like to have a document that describes how:
+  <li><ul>I would like to have a document that describes how:
        <li>discussions are done</li>
        <li>decisions are made</li>
        <li>tools are used to track project items</li>
@@ -13,3 +13,5 @@
 <li>And I would like the document to be maintained by repo owner</li> 
 <li>And I would like the document to be updated with pull requests from project members</li> 
 </ul></font>
+
+1.  
