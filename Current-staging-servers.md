@@ -1,7 +1,8 @@
 ### Staging
-[websiteone-develop.herokuapp.com](http://websiteone-develop.herokuapp.com/) 
+Deploys with Travis CI Continuous Deployment.
 
-- Will be deploying 'develop' branch when set up with Travis CI Continuous Deployment. [Temporary branch - 'heroku'](https://github.com/AgileVentures/WebsiteOne/tree/heroku)
+- develop: [websiteone-develop.herokuapp.com](http://websiteone-develop.herokuapp.com/) 
+- master: [websiteone-production.herokuapp.com](http://websiteone-production.herokuapp.com/) 
 
 ### Developer servers
 
