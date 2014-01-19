@@ -7,7 +7,8 @@
 </ul></font>
 
 ### Altering someone's code
-#### Simply don't do it unless you really have to in order to deliver your feature.  If it is the case, then:
+#### Simply don't do it unless you really have to in order to deliver your feature.  
+If it is the case, then:
     * Discuss the issue with the author on skype (or by other means)
     * Leave a comment in the code for the author, e.g. 'Consider refactoring using helper methods'
     * Leave a comment on altered lines in the commit, explaining the reasons for alterations
