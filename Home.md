@@ -1,8 +1,11 @@
+## Project overview
+* [[Project Mission, Goals and Vision]]
+## Project workflow
+* [[Project coordination outline]]
 * [[Code style and conventions]]
 * [[Current staging servers]]
-* [[Development environment set up for memebers]]
-* [[Features and Implementations map]]
-* [[Project coordination outline]]
-* [[Project Mission, Goals and Vision]]
 * [[Scrum Minutes]]
+## Getting involved
+* [[Development environment set up for members]]
+## Literature and reference
 * [[Thoughts on integrating Pair Programming with BDD and TDD]]
