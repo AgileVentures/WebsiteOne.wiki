@@ -7,12 +7,13 @@
 </ul></font>
 
 ### Altering someone's code
-#### Simply don't do it unless you have to in order to deliver your feature.
-    * Alter code in a pairing session with the original author
+#### Simply don't do it unless you really have to in order to deliver your feature.  If it is the case, then:
     * Discuss the issue with the author on skype (or by other means)
     * Leave a comment in the code for the author, e.g. 'Consider refactoring using helper methods'
     * Leave a comment on altered lines in the commit, explaining the reasons for alterations
-    * Make sure all test are passing
+    * Make sure all tests are passing
+
+If it is a refactoring issue, it is better if point out the the issue to the author and let him do it himself or alter code in a pairing session with him.
 
 ### Comments in code
     * The code should simple enough to self-explanatory, so you should not comment on **HOW** the code works
