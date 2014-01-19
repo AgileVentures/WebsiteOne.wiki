@@ -1,4 +1,4 @@
-# Agile Ventures Wiki
+D# Agile Ventures Wiki
 
 ### Project overview
 * [[Project Mission, Goals and Vision]]
@@ -8,6 +8,10 @@
 * [[Code style and conventions]]
 * [[Current staging servers]]
 * [[Scrum Minutes]]
+
+Documents TBD:
+    - [[Additions to Project Goals and Vision]]
+    - [[Ideas]]
 
 ### Getting involved
 * [[Development environment set up for members]]
