@@ -24,7 +24,7 @@ If it is a refactoring issue, it is better to point out the the issue to the aut
     * Comments should be done in the following format: 
         * # Comment (general comment)
         * #TODO NS Comment (a personal todo, where NS = NameSurname initials)
-        * #TODO Comment (anyone todo)
+        * #TODO Comment (anyone's todo)
 
 ### Hardcoded data
 When hardcoding test data, e.g. a parameter for a method call ( get :edit, id: **1** ) - leave a comment in the code, indicating that this hardcoded data is to be replaced.  
