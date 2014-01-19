@@ -1,4 +1,4 @@
-D# Agile Ventures Wiki
+# Agile Ventures Wiki
 
 ### Project overview
 * [[Project Mission, Goals and Vision]]
