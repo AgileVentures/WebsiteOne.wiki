@@ -15,7 +15,7 @@ If it is the case, then:
     * Leave a comment on altered lines in the commit, explaining the reasons for alterations
     * Make sure all tests are passing
 
-If it is a refactoring issue, it is better if point out the the issue to the author and let him do it himself or alter code in a pairing session with him.
+If it is a refactoring issue, it is better to point out the the issue to the author and let him do it himself or alter code in a pairing session with him.
 
 ### Comments in code
     * The code should simple enough to self-explanatory, so you should not comment on **HOW** the code works
