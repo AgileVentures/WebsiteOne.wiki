@@ -8,8 +8,8 @@
 
 ### Altering someone's code
 #### Simply don't do it unless you really have to in order to deliver your feature.  
-
 If it is the case, then:
+
     * Discuss the issue with the author on skype (or by other means)
     * Leave a comment in the code for the author, e.g. 'Consider refactoring using helper methods'
     * Leave a comment on altered lines in the commit, explaining the reasons for alterations
@@ -22,9 +22,9 @@ If it is a refactoring issue, it is better if point out the the issue to the aut
     * Comments can be added to to explain **WHY** this code is here and is doing what it is doing
     * Comments can also be used to leave a message for other developers, e.g. 'needs refactoring', 'will be replaced',  etc.
     * Comments should be done in the following format: 
-        - # Comment (general comment)
-        - #TODO NS Comment (a personal todo, where NS = NameSurname initials)
-        - #TODO Comment (anyone todo)
+        * # Comment (general comment)
+        * #TODO NS Comment (a personal todo, where NS = NameSurname initials)
+        * #TODO Comment (anyone todo)
 
 ### Hardcoded data
 When hardcoding test data, e.g. a parameter for a method call ( get :edit, id: **1** ) - leave a comment in the code, indicating that this hardcoded data is to be replaced.  
