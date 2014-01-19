@@ -8,11 +8,11 @@ D# Agile Ventures Wiki
 * [[Code style and conventions]]
 * [[Current staging servers]]
 * [[Scrum Minutes]]
+ 
+* Documents TBD:
 
-Documents TBD:
-
-    - [[Additions to Project Goals and Vision]]
-    - [[Ideas]]
+    * [[Additions to Project Goals and Vision]]
+    * [[Ideas]]
 
 ### Getting involved
 * [[Development environment set up for members]]
