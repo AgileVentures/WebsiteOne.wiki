@@ -1,14 +1,14 @@
-## Project overview
+### Project overview
 * [[Project Mission, Goals and Vision]]
 
-## Project workflow
+### Project workflow
 * [[Project coordination outline]]
 * [[Code style and conventions]]
 * [[Current staging servers]]
 * [[Scrum Minutes]]
 
-## Getting involved
+### Getting involved
 * [[Development environment set up for members]]
 
-## Literature and reference
+### Literature and reference
 * [[Thoughts on integrating Pair Programming with BDD and TDD]]
