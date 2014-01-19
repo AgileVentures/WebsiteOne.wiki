@@ -1,5 +1,5 @@
 ## [WebsiteOne](http://websiteone-develop.herokuapp.com/) 
-#### Mission statement 
+## Mission statement 
 #### To provide a platform for online collaboration and crowdsourced project development.
 
 ## Main features 
