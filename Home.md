@@ -7,7 +7,6 @@
 * [[Project coordination outline]]
 * [[Code style and conventions]]
 * [[Current staging servers]]
-* [[Scrum Minutes]]
 * Documents TBD:
 
     * [[Additions to Project Goals and Vision]]
