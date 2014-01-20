@@ -1,3 +1,1 @@
-* auto-gen TOC:
-{:toc}
-Agile Ventures
+Agile Ventures footer
