@@ -46,7 +46,7 @@ It contains two, most important, branches: master and develop.
 5\.  When the story is complete:
    * the story owner checks that all tests are passing
    * checks if the story branch has the latest changes from the main repo's develop branch
-   * **merges the latest develop branch changes into the story branch**
+   * **merges the latest develop branch changes into the story branch** (use merge -rebase ?)
    * checks that all tests are passing
    * creates a pull request for the project owner to be pulled into the main repo develop branch
    * deploys (if a demo is necessary) the story branch into his own staging server
@@ -60,5 +60,7 @@ For example:
         Change the message displayed by hello.rb
         - Update the #sayHello method to output the user's name
         - Change the #sayGoodbye method to a friendlier message
+
+7\.  Recommendations on using Git: (upstream, fetch, pull, merge, branch, etc.)
 
 ### Pivotal tracker flow: TBD
