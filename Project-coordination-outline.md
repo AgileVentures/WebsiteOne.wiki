@@ -63,4 +63,12 @@ For example:
 
 7\.  Recommendations on using Git: (upstream, fetch, pull, merge, branch, etc.)
 
-### Pivotal tracker flow: TBD
+### Pivotal tracker flow: TBD (unfinished)
+
+1.  Create a story in icebox
+
+2.  Description, tasks.
+
+3.  Add a discussion point to the Agenda
+
+4.  Discuss, approve, move into backlog
