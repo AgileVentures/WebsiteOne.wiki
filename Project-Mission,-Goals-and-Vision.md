@@ -1,4 +1,4 @@
-[[_Sidebar.md]]
+[[_Sidebar]]
 ## [WebsiteOne](http://websiteone-develop.herokuapp.com/) 
 ## Mission statement 
 #### To provide a platform for online collaboration and crowdsourced project development.
