@@ -17,7 +17,7 @@
 ### Approved:
 
 ***
-1.  Scrum meetings (AgileVenture Projects) are done twice a day: 10.00 UTC and 15.15 UTC
+1.  Scrum meetings (AgileVenture Projects) are done three times a day: 10.00 UTC, 15.15 UTC and 19:00 UTC
 
 ### In review (TBD and moved into Approved section):
 
