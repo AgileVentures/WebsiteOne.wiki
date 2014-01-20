@@ -14,7 +14,49 @@
 <li>And I would like the document to be updated with pull requests from project members</li> 
 </ul></font>
 
+### Approved:
+
+***
 1.  Scrum meetings (AgileVenture Projects) are done twice a day: 10.00 UTC and 15.15 UTC
-2.  Git flow: TBD
-3.  Pivotal tracker flow: TBD
-4.  
+
+### In review:
+
+***
+
+### Git flow:
+
+1\. The main repo for the project is https://github.com/AgileVentures/WebsiteOne.  It contains two, most important, branches: master and develop.
+
+    * master - has the latest features that were accepted by the customer
+    * develop - has the latest features that were accepted by the project owner
+
+2\.  Project developers have their own repos that contain a forked develop branch. 
+
+3\.  When somebody starts implementing a story from pivotal tracker **Current** list:
+   * he is marked as a story owner in PT and 
+   * he fetches the latest changes from the main repo **develop** branch
+   * he creates a new branch (which is branched off the develop branch) in his repo with a name that corresponds to the name of the story
+
+4\. Developers that wish to collaborate on that story:
+   * should fetch/fork the latest story branch changes from the story owner's repo 
+   * should push their changes to their own repo and create a pull request for the story owner
+
+5\.  When the story is complete:
+   * the story owner checks that all tests are passing
+   * checks if the story branch has the latest changes from the main repo's develop branch
+   * merges the latest develop branch changes into the story branch
+   * checks that all tests are passing
+   * creates a pull request for the project owner to be pulled into the main repo develop branch
+   * deploys (if a demo is necessary) the story branch into his own staging server
+
+6\.  Conventions for commit and pull requests messages:
+   * summarize the entire commit/PR on the first line in less than 50 characters
+   * leave a blank line, then add a detailed explanation of what’s been changed. 
+
+For example:
+
+        Change the message displayed by hello.rb
+        - Update the #sayHello method to output the user's name
+        - Change the #sayGoodbye method to a friendlier message
+
+### Pivotal tracker flow: TBD
