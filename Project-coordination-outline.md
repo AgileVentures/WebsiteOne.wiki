@@ -67,7 +67,7 @@ For example:
 
 1.  Create a story in icebox
 
-2.  Description, tasks.
+2.  Description, tasks, owner, points, activity.
 
 3.  Add a discussion point to the Agenda
 
