@@ -25,7 +25,9 @@
 
 ### Git flow:
 
-1\. The main repo for the project is https://github.com/AgileVentures/WebsiteOne.  It contains two, most important, branches: master and develop.
+1\. The main repo for the project is https://github.com/AgileVentures/WebsiteOne.  
+
+It contains two, most important, branches: master and develop.
 
     * master - has the latest features that were accepted by the customer
     * develop - has the latest features that were accepted by the project owner
