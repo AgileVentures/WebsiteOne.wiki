@@ -67,8 +67,10 @@ For example:
 
 1.  Create a story in icebox
 
-2.  Description, tasks, owner, points, activity.
+2.  Description, tasks, owner, points, activity, epics, chores, bugs.
 
 3.  Add a discussion point to the Agenda
 
 4.  Discuss, approve, move into backlog
+
+5. Start, Finish, Deliver, Accept, Reject.
