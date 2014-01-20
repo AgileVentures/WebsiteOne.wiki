@@ -36,7 +36,7 @@ It contains two, most important, branches: master and develop.
 
 3\.  When somebody starts implementing a story from pivotal tracker **Current** list:
    * he is marked as a story owner in PT 
-   * he fetches the latest changes from the main repo **develop** branch
+   * he **fetches the latest changes from the main repo *develop* branch**
    * he creates a new branch in his repo (which is branched off the latest develop branch) with a name that corresponds to the name of the story
 
 4\. Developers that wish to collaborate on that story:
@@ -46,7 +46,7 @@ It contains two, most important, branches: master and develop.
 5\.  When the story is complete:
    * the story owner checks that all tests are passing
    * checks if the story branch has the latest changes from the main repo's develop branch
-   * merges the latest develop branch changes into the story branch
+   * **merges the latest develop branch changes into the story branch**
    * checks that all tests are passing
    * creates a pull request for the project owner to be pulled into the main repo develop branch
    * deploys (if a demo is necessary) the story branch into his own staging server
