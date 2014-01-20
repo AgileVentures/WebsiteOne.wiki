@@ -32,12 +32,12 @@ It contains two, most important, branches: master and develop.
     * master - has the latest features that were accepted by the customer
     * develop - has the latest features that were accepted by the project owner
 
-2\.  Project developers have their own repos that contain a forked develop branch. 
+2\.  Project developers have their own repos which are initially forked off the main repo. 
 
 3\.  When somebody starts implementing a story from pivotal tracker **Current** list:
-   * he is marked as a story owner in PT and 
+   * he is marked as a story owner in PT 
    * he fetches the latest changes from the main repo **develop** branch
-   * he creates a new branch (which is branched off the develop branch) in his repo with a name that corresponds to the name of the story
+   * he creates a new branch in his repo (which is branched off the latest develop branch) with a name that corresponds to the name of the story
 
 4\. Developers that wish to collaborate on that story:
    * should fetch/fork the latest story branch changes from the story owner's repo 
