@@ -74,3 +74,8 @@ For example:
 4.  Discuss, approve, move into backlog
 
 5. Start, Finish, Deliver, Accept, Reject.
+
+
+### CI
+
+1. Travis and CI
