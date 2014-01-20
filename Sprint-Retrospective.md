@@ -8,3 +8,7 @@ This is a two-hours bi-weekly meeting, after the Sprint Review and before the Sp
 2.  Identify and order the major items that went well and potential improvements.
 3.  Create a plan for implementing improvements to the way the Scrum Team does its work. 
 
+Current issues:
+* Using Lo-Fi prototypes
+* Rules for branching
+* Lay Blame - how to avoid it, present some rules
