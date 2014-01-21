@@ -1,8 +1,8 @@
 ### Staging
 Deploys with Travis CI Continuous Deployment.
 
-- develop: [websiteone-develop.herokuapp.com](http://websiteone-develop.herokuapp.com/) 
-- master: [websiteone-production.herokuapp.com](http://websiteone-production.herokuapp.com/) 
+- develop: [websiteone-develop.herokuapp.com](http://websiteone-develop.herokuapp.com/) [![Build Status](https://travis-ci.org/AgileVentures/WebsiteOne.png?branch=develop)](https://travis-ci.org/AgileVentures/WebsiteOne) 
+- master: [websiteone-production.herokuapp.com](http://websiteone-production.herokuapp.com/) [![Build Status](https://travis-ci.org/AgileVentures/WebsiteOne.png?branch=master)](https://travis-ci.org/AgileVentures/WebsiteOne)
 
 ### Developer servers
 
