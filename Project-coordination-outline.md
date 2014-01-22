@@ -48,7 +48,7 @@ It contains two, most important, branches: master and develop.
    * checks if the story branch has the latest changes from the main repo's develop branch
    * **merges the latest develop branch changes into the story branch** (use merge -rebase ?)
    * checks that all tests are passing (rspec and cucumber)
-   * creates a pull request for the project owner to be pulled into the main repo develop branch
+   * creates a pull request for the project owner to be pulled into the main repo develop branch (pull request should have comments...)
    * deploys (if a demo is necessary) the story branch into his own staging server
 
 6\.  Conventions for commit and pull requests messages:
