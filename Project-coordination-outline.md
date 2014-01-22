@@ -44,10 +44,10 @@ It contains two, most important, branches: master and develop.
    * should push their changes to their own repo and create a pull request for the story owner
 
 5\.  When the story is complete:
-   * the story owner checks that all tests are passing
+   * the story owner checks that all tests are passing (rspec and cucumber)
    * checks if the story branch has the latest changes from the main repo's develop branch
    * **merges the latest develop branch changes into the story branch** (use merge -rebase ?)
-   * checks that all tests are passing
+   * checks that all tests are passing (rspec and cucumber)
    * creates a pull request for the project owner to be pulled into the main repo develop branch
    * deploys (if a demo is necessary) the story branch into his own staging server
 
