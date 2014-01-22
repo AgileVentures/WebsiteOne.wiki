@@ -11,4 +11,4 @@ This is a two-hours bi-weekly meeting, after the Sprint Review and before the Sp
 Current issues:
 * Using Lo-Fi prototypes
 * Rules for branching
-* Lay Blame - how to avoid it, present some rules
+* Lay Blame - how to avoid it
