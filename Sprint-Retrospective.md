@@ -11,4 +11,5 @@ This is a two-hours bi-weekly meeting, after the Sprint Review and before the Sp
 Current issues:
 * Using Lo-Fi prototypes
 * Rules for branching
+* Timetables for Scrum events (Sprint Planning, Sprint Review, Sprint Retrospective)
 * Lay Blame - how to avoid it
