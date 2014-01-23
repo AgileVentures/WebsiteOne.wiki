@@ -10,7 +10,7 @@
 * Documents TBD:
 
     * [[Additions to Project Goals and Vision]]
-    * [[Ideas]]
+    * [[Project wishlist]]
 
 ### Getting involved
 * [[Development environment set up for members]]
