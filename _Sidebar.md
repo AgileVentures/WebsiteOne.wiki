@@ -11,7 +11,7 @@
     * [[Ideas]]
 
 **Getting involved**
-* [[Development environment set up for members]]
+* [[Development environment set up]]
 
 **Literature and reference**
 * [[Thoughts on integrating Pair Programming with BDD and TDD]]
