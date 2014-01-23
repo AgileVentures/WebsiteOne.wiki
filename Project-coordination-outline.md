@@ -38,7 +38,7 @@ It contains two, most important, branches: master and develop.
    * Open your terminal and navigate to the folder where you want to store the WebsiteOne project.
    * Clone the project from your GitHub account to your local machine using ```git clone https://github.com/YOUR_GITHUB_USERNAME/WebsiteOne```
    * Remember that the current codebase is the **develop** branch. Use ```git checkout develop``` 
-   * Visit [[Development environment set up for members]] for further info. 
+   * Visit [[Development environment set up]] for further info. 
 
 3\.  When somebody starts implementing a story from pivotal tracker **Current** list:
    * he is marked as a story owner in PT 
