@@ -3,7 +3,7 @@
 #### To provide a platform for online collaboration and crowdsourced project development.
 
 ## Main features 
-(for user stories please visit [PT](https://www.pivotaltracker.com/s/projects/982890))
+(for user stories please visit [WebsiteOne on PivotalTracker](https://www.pivotaltracker.com/s/projects/982890))
 - Build up and manage a user base
 - Spread AgileVentures mission statement (marketing)
 - Tools for project management
