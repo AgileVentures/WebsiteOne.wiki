@@ -6,6 +6,7 @@
 ### Project workflow
 * [[Project coordination outline]]
 * [[Code style and conventions]]
+    * [[Rails Asset Pipeline]]
 * [[Current staging servers]]
 * Documents TBD:
 
