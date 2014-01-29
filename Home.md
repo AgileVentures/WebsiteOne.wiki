@@ -2,16 +2,13 @@
 
 ### Project overview
 * [[Project Mission, Goals and Vision]]
+    * [[Project wishlist]]
 
 ### Project workflow
 * [[Project coordination outline]]
 * [[Code style and conventions]]
     * [[Rails Asset Pipeline]]
 * [[Current staging servers]]
-* Documents TBD:
-
-    * [[Additions to Project Goals and Vision]]
-    * [[Project wishlist]]
 
 ### Getting involved
 * [[Development environment set up]]
