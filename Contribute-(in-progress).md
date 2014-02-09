@@ -1,4 +1,4 @@
-## Create an Issue on Github
+## Create an Issue
 
 The first step is to create an issue with GitHub Issues, after searching the issues to make sure that another developer hasn't already submitted the same ticket.
 
