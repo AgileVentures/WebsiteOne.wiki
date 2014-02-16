@@ -8,6 +8,7 @@
 * [[Project coordination outline]]
 * [[Code style and conventions]]
     * [[Rails Asset Pipeline]]
+    * [[Create tags for project]]
 * [[Current staging servers]]
 
 ### Getting involved
