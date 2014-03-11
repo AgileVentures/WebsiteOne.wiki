@@ -1,3 +1,5 @@
+### THIS METHOS OF DEPLOYING ASSETS HAS BEEN DEPRECATED!
+
 **In order to get assets to work on Heroku (js, css and images) we need to precompile them.** 
 
 The Rails asset pipeline provides an assets:precompile rake task to allow assets to be compiled and cached up front rather than compiled every time the app boots.
