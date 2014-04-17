@@ -45,7 +45,7 @@ OSX no longer needs host: `localhost` in `database.yml` if you export PG_HOST=lo
 * Heroku deployment
 
 
-### capybara-webkit gem
+## capybara-webkit gem
 
 The `capybara-webkit` gem needs the Qt toolchain (including qmake and the webkit library and header files). You want version 4.8 or later. To install them in Ubuntu release 12.04 LTS "precise pangolin", or later, run: 
 
@@ -53,7 +53,7 @@ The `capybara-webkit` gem needs the Qt toolchain (including qmake and the webkit
 
 This command also works on Debian 7.
 
-If you have an older version of Ubuntu, you can install a new version from scratch, or upgrade with `sudo do-release-upgrade`.  If on Amazon EC2, see (this article)[http://gregrickaby.com/safely-update-an-ubuntu-ec2-instance-on-amazon-aws/]
+If you have an older version of Ubuntu, you can install a new version from scratch, or upgrade with `sudo do-release-upgrade`. If on Amazon EC2, see http://gregrickaby.com/safely-update-an-ubuntu-ec2-instance-on-amazon-aws/
 
 For other platforms, see http://qt-project.org/downloads. 
 
