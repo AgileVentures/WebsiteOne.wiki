@@ -59,4 +59,8 @@ For other platforms, see http://qt-project.org/downloads.
 
 Note that on Mac, even after performing the aforementioned install, you are likely to need to install something else to get the `qmake` build tool. Install [Homebrew](http://brew.sh/), if you don't have it already, then run `brew install qt`. Then you should be able to run `gem install capybara-webkit -v '1.0.0'` successfully.
 
-After that try running `bundle install` again. 
+After that try running `bundle install` again.
+
+## Phantomjs
+
+On Linux run `sudo apt-get install phantomjs` 
