@@ -4,8 +4,6 @@ A great guide to starting off the project can be found [here](http://www.agileve
 
 ## Step 2: Run the setup script
 
-> Under construction
-
 Get the project dependencies with
 https://github.com/AgileVentures/setup-scripts/blob/develop/scripts/rails_setup.sh
 
