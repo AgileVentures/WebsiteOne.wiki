@@ -5,6 +5,7 @@ A great guide to starting off the project can be found [here](http://www.agileve
 ## Step 2: Run the setup script
 
 Get the project dependencies by running these 2 commands in a bash shell terminal
+
     wget https://github.com/AgileVentures/setup-scripts/raw/develop/scripts/rails_setup.sh
     WITH_PHANTOMJS=true REQUIRED_RUBY=2.1.11  source rails_setup.sh
 
