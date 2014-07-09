@@ -29,4 +29,4 @@ Discuss any errors with the team.
 
 ## Step 6. Start the server
 
-> Under construction
+    bundle exec rails s
