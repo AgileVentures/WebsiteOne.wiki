@@ -9,7 +9,7 @@ Get the project dependencies by running these 2 commands in a bash shell termina
     wget https://github.com/AgileVentures/setup-scripts/raw/develop/scripts/rails_setup.sh
     WITH_PHANTOMJS=true REQUIRED_RUBY=2.1.11  source rails_setup.sh
 
-This script works best with Ubuntu 14.04 (Trusty Tahr) and Mac OS X 10.9 Maverick, but please contribute installation instructions for other platforms.
+This script works best with Ubuntu 14.04 (Trusty Tahr) and Mac OS X 10.9 Mavericks, but please contribute installation instructions for other platforms.
 
 ## Step 3: Install the gems
 
