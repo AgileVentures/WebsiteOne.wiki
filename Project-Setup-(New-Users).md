@@ -5,3 +5,22 @@ A great guide to starting off the project can be found [here](http://www.agileve
 ## Step 2: Run the setup script
 
 > Under construction
+
+Get the project dependencies with
+https://github.com/AgileVentures/setup-scripts/blob/develop/scripts/rails_setup.sh
+
+## Step 3: Get git 
+
+> Under construction
+
+## Step 4: Get a github account
+
+> Under construction
+
+## Step 5: Clone the repository
+
+git clone https://github.com/AgileVentures/WebsiteOne.git
+
+or 
+
+git clone git@github.com:AgileVentures/WebsiteOne.git
