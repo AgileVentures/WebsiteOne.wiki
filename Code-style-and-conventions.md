@@ -10,7 +10,8 @@ Sub-documents
      <li> And I would like developers to follow it</li>
      <li> And I would like the document to be maintained by the code reviewer and updated with pull requests from project members</li>
 </ul></font>
-
+### Collaborative Software Development
+Within the WebsitOne project, we are dedicated to PairProgramming and collaborative learning. That means that we strive to solve programming challenges in pairs and document our efforts so that other members can review our work after the fact. That means that we make use of Hangouts on Air, GitHub Pong, Peer review, etc for ALL code and documentation we produce within the WebsiteOne project. By fully adopting those methods, we can make sure that all AgileVentures members can benefit from our work. 
 ### Altering someone's code
 #### Simply don't do it unless you really have to in order to deliver your feature.  
 If it is the case, then:
