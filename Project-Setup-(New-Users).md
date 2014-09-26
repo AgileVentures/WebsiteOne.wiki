@@ -30,3 +30,7 @@ Discuss any errors with the team.
 ## Step 6. Start the server
 
     bundle exec rails s
+
+## Troubleshooting
+
+You can find some solutions [on this page](https://github.com/AgileVentures/WebsiteOne/wiki/Development-environment-set-up)
