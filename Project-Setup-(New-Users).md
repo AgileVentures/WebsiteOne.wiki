@@ -23,7 +23,7 @@ This script works best with Ubuntu 14.04 (Trusty Tahr) and Mac OS X 10.9 Maveric
 
     bundle exec rake spec
     bundle exec rake jasmine:ci
-    xvfb-run bundle exec rake cucumber
+    bundle exec rake cucumber
 
 Discuss any errors with the team.
 
