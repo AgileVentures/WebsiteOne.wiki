@@ -10,11 +10,13 @@
    * Open your browser and navigate to: ```localhost:3000```
    * **If everything is okay with your set up, you should now see the WebsiteOne site in your browser.**
 
-### Installation script
+### Installation script (outdated)
 
-If you are on a Linux system you can execute a script that makes sure that you have all the necessary software installed on your system. The script also clones the WebsiteOne project and runs all the steps needed to set up the development enviroment for you.
+If you are on a Linux system you can execute a script that makes sure that you have all the necessary software installed on your system. The script also clones the WebsiteOne project and runs all the steps needed to set up the development environment for you.
 
-See the following [install script](https://gist.github.com/apelade/8203553) 
+See the following [install script](https://gist.github.com/apelade/8203553)
+
+**NOTE**: A new experimental script can be found [here](https://github.com/AgileVentures/WebsiteOne/blob/develop/script/setup.sh), it comes bundled with the project, however it does not include the setup for PostgreSQL. If you have trouble using this script, please reach out to us on Slack or submit an issue on [this project](https://github.com/AgileVentures/setup-scripts).
 
 ### Installation issues (TBD)
 
