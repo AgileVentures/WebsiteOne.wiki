@@ -83,6 +83,9 @@ On Linux run `sudo apt-get install phantomjs`
 On OSX:
 
 ```gem uninstall libv8
+
    brew install v8
+
    gem install therubyracer
+
    gem install libv8 -v '3.16.14.3' -- --with-system-v8````
