@@ -7,7 +7,7 @@ A great guide to starting off the project can be found [here](http://www.agileve
 Get the project dependencies by running these 2 commands in a bash shell terminal
 
     wget https://github.com/AgileVentures/setup-scripts/raw/develop/scripts/rails_setup.sh
-    WITH_PHANTOMJS=true REQUIRED_RUBY=2.1.1  source rails_setup.sh
+    WITH_PHANTOMJS=true REQUIRED_RUBY=2.1.5  source rails_setup.sh
 
 This script works best with Ubuntu 14.04 (Trusty Tahr) and Mac OS X 10.9 Mavericks, but please contribute installation instructions for other platforms.
 
