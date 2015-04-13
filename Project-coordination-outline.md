@@ -1,15 +1,17 @@
-   `"In order to be familiar with mechanics of project coordination
-   As a developer
-   I would like to have a document that describes how:
-   discussions are done
-   decisions are made
-   tools are used to track project items
-   commits and accepts are made
-   git flow recommendations
-   roles are assigned to project members
-   And I would like developers to follow it"`
+`"In order to be familiar with mechanics of project coordination
+As a developer
+I would like to have a document that describes how:
+discussions are done
+decisions are made
+tools are used to track project items
+commits and accepts are made
+git flow recommendations
+roles are assigned to project members
+And I would like developers to follow it"`
+
 ### Developer Team meetings
 Apart from joining the usual AgileVentures scrums, we have a weekly developer meeting just after the Americas scrum at 1800 UTC every Wednesday and an optional second weekly meeting at the same time on Saturday.
+
 ### Pivotal Tracker flow
 For any feature request, create an abstract story in the icebox with a clear user story attached to the description. For example:
 
@@ -45,34 +47,52 @@ Note: if the acceptance criteria of the story changes significantly during the c
 Other Pivotal Story Types
 TODO
 
-Git flow:
+### Git flow:
+
 1. If not already done, create a fork of the main repository on GitHub: https://github.com/AgileVentures/WebsiteOne and clone the repository:
 
-$ git clone git@github.com:<username>/WebsiteOne.git
+  ```
+  $ git clone git@github.com:<username>/WebsiteOne.git
+  ```
 
-This requires SSH keys to be set up on GitHub, for more information, check out this link: https://help.github.com/articles/generating-ssh-keys. For more information on setting up the project locally, refer to this document.
+  This requires SSH keys to be set up on GitHub, for more information, check out this link:
+  https://help.github.com/articles/generating-ssh-keys. 
+
+  For more information on setting up the project locally, refer to this document.
 
 2. Branch off from develop and begin development:
 
-$ git checkout develop
-$ git checkout -b my-story-name
+  ```
+  $ git checkout develop
+  $ git checkout -b my-story-name
+  ```
+
 3. Developers that wish to collaborate on that story should:
 
-communicate with the story owner and request a pair programming session, if that is not possible, try to negotiate offline pong
-mark themselves as additional owners on the Pivotal Tracker story after contributing to the solution
+  - communicate with the story owner and request a pair programming session, if that is not possible, try to negotiate offline pong
+  - mark themselves as additional owners on the Pivotal Tracker story after contributing to the solution
+
 4. When the story is complete:
 
-merge with the latest upstream/develop branch, so that his pull request contains all the latest changes:
-$ git fetch upstream 
-$ git merge upstream/develop
+  merge with the latest upstream/develop branch, so that his pull request contains all the latest changes:
+  ```
+  $ git fetch upstream 
+  $ git merge upstream/develop
+  ```
 
-check that all tests are passing (Rspec, Cucumber and Jasmine)
-$ bundle exec rspec
-$ bundle exec cucumber
-$ bundle exec rake jasmine:ci
-create a pull request to the main repository's develop branch
-deploy (if a demo is necessary) on Heroku so that reviewers can view the change on a live site
+  check that all tests are passing (`Rspec`, `Cucumber` and `Jasmine`)
+  ```
+  $ bundle exec rspec
+  $ bundle exec cucumber
+  $ bundle exec rake jasmine:ci
+  ```
+
+  create a pull request to the main repository's develop branch
+  deploy (if a demo is necessary) on Heroku so that reviewers can view the change on a live site
+
 5. When a pull request is submitted:
-the story enters a discussion stage, where other members and story owners will review the code and collaborate to improve the implementation through comments.
+
+  the story enters a discussion stage, where other members and story owners will review the code and collaborate to improve the implementation through comments.
+
 6. When the pulled request story has reached a consensus between other members the project or technical lead will merge the story.
 
