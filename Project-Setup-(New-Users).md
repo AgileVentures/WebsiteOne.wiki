@@ -11,6 +11,17 @@ Get the project dependencies by running these 2 commands in a bash shell termina
 
 This script works best with Ubuntu 14.04 (Trusty Tahr) and Mac OS X 10.9 Mavericks, but please contribute installation instructions for other platforms.
 
+**Note:** On OSX El Capitan and above, you may get this error:
+
+    An error occurred while installing eventmachine (1.0.7), and Bundler cannot continue.
+    Make sure that `gem install eventmachine -v '1.0.7'` succeeds before bundling.
+
+If you then try to install that gem, it also fails like this: https://github.com/eventmachine/eventmachine/issues/643, which is because OpenSSL is no longer distributed with OSX so you may need to use brew to set it up:
+
+    brew link openssl --force
+
+Then re-try the rails_setup.sh line above and you should be good to go on to the next step.
+
 ## Step 3: Install the gems
 
     bundle install
