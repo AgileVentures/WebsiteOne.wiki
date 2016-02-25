@@ -3,7 +3,7 @@
 #### To provide a platform for online collaboration and crowdsourced project development.
 
 ## Main features 
-(for user stories please visit [WebsiteOne on PivotalTracker](https://www.pivotaltracker.com/s/projects/982890))
+(for user stories please visit [WebsiteOne on waffle.io](https://waffle.io/AgileVentures/WebsiteOne))
 - Build up and manage a user base
 - Spread AgileVentures mission statement (marketing)
 - Tools for project management
@@ -20,6 +20,5 @@ To get involved please contact Sam Joseph <tansaku@gmail.com> or tansaku on Skyp
 - Visit [Staging & developers servers](https://github.com/AgileVentures/WebsiteOne/wiki/Current-staging-servers)
 
 ##### And browse the original [WebsitOne Prototype](http://websiteone.herokuapp.com/) - slightly outdated. 
-
 
 
