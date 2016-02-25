@@ -16,9 +16,8 @@ To get involved please contact Sam Joseph <tansaku@gmail.com> or tansaku on Skyp
 ##### To get to know the different bits and pieces of the project, please acquaint yourself with it by using the following resources:
 - Visit [Agile Ventures site](http://agileventures.org)
 - Visit [G+ Pair Programming community ](https://plus.google.com/communities/100279740984094902927)
-- Visit [WebsiteOne on Pivotal Tracker](https://www.pivotaltracker.com/s/projects/982890)
+- Visit [WebsiteOne on waffle.io](https://waffle.io/AgileVentures/WebsiteOne)
 - Visit [Staging & developers servers](https://github.com/AgileVentures/WebsiteOne/wiki/Current-staging-servers)
 
 ##### And browse the original [WebsitOne Prototype](http://websiteone.herokuapp.com/) - slightly outdated. 
-
 
