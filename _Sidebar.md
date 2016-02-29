@@ -1,6 +1,6 @@
 **Project overview**
 * [[Project Mission, Goals and Vision]]
-* [[Project Setup (New Users)]]
+* **MOVED** [[Project Setup (New Users)]]
 
 **Project workflow**
 * [[Project coordination outline]]
