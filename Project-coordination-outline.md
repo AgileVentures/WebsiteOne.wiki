@@ -1,9 +1,7 @@
-> In order to be familiar with mechanics of project coordination
-
-> As a developer
-
+> As a developer  
+> In order to be familiar with mechanics of project coordination  
 > I would like to have a document that describes how:
-
+ 
 > * discussions are done
 * decisions are made
 * tools are used to track project items
