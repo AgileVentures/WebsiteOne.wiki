@@ -19,26 +19,29 @@ Apart from joining the usual AgileVentures standups, we have a weekly developer 
 ### Waffle flow
 For any feature request, create a github issue with a clear user story attached to the description. For example:
 
-> Title:
+> **Title:**<br>
 > Image uploading on project description
-> Description:
-> As a user,
-> So that I may have a better understanding of the project goals,
-> I would like to see images of the projects goals or accomplishments
+> **Description:**<br>
+> As a user,  
+> So that I may have a better understanding of the project goals,  
+> I would like to see images of the projects goals or accomplishments  
+
 The story should be discussed with the project managers ([Sam](http://github.com/tansaku) and [Raoul](http://github.com/diraulo)) and other developers in a standup or developer meeting to ensure that the feature is in line with the project goals and direction.
 
 Following the discussion, a clear acceptance criteria should now be defined on the story, and if necessary, the story should be split into smaller (preferably independent) stories:
 
-> Title:
-> Image uploading on project description
-> Description:
-> As a user,
-> So that I may have a better understanding of the project goals,
-> I would like to see images of the project goals or accomplishments
-> Acceptance Criteria:
-> - a user should be able to upload images through Mercury's native interface and attach it to the project description
-> - images should also be rendered in the preview of the description
-It is up to the client to prioritize the story and move it into the backlog when he feels the feature needs to be implemented
+> **Title:**<br>
+> Image uploading on project description  
+
+> **Description:**<br>
+> As a user,  
+> So that I may have a better understanding of the project goals,  
+> I would like to see images of the project goals or accomplishments  
+> Acceptance Criteria:  
+> - a user should be able to upload images through Mercury's native interface and attach it to the project description  
+> - images should also be rendered in the preview of the description  
+
+It is up to the project managers to prioritize the story by adding priority labels or placing it higher in the relevant waffle column
 
 Stories (rather than chores or bugfixes) in the backlog should then be estimated in a developer meeting. At this point, the story is estimated and ready to begin.
 
@@ -91,4 +94,3 @@ Once completed, a pull request should be submitted and the story should be updat
   the story enters a discussion stage, where other members and story owners will review the code and collaborate to improve the implementation through comments.
 
 6. The project managers will take the final decision about when to merge the story.
-
