@@ -17,5 +17,3 @@ To get involved please contact Sam Joseph <sam@agileventures.org> or Thomas Ochm
 - Visit [Agile Ventures site](http://agileventures.org)
 - Visit [WebsiteOne on waffle.io](https://waffle.io/AgileVentures/WebsiteOne)
 - Visit [Staging & developers servers](https://github.com/AgileVentures/WebsiteOne/wiki/Current-staging-servers)
-
-##### And browse the original [WebsitOne Prototype](http://websiteone.herokuapp.com/) - slightly outdated. 
