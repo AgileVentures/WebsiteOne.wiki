@@ -19,9 +19,10 @@ Apart from joining the usual AgileVentures standups, we have a weekly developer 
 ### Waffle flow
 For any feature request, create a github issue with a clear user story attached to the description. For example:
 
-> **Title:**<br>
-> Image uploading on project description
-> **Description:**<br>
+> **Title:**  
+> Image uploading on project description  
+
+> **Description:**  
 > As a user,  
 > So that I may have a better understanding of the project goals,  
 > I would like to see images of the projects goals or accomplishments  
@@ -30,10 +31,10 @@ The story should be discussed with the project managers ([Sam](http://github.com
 
 Following the discussion, a clear acceptance criteria should now be defined on the story, and if necessary, the story should be split into smaller (preferably independent) stories:
 
-> **Title:**<br>
+> **Title:**  
 > Image uploading on project description  
 
-> **Description:**<br>
+> **Description:**  
 > As a user,  
 > So that I may have a better understanding of the project goals,  
 > I would like to see images of the project goals or accomplishments  
