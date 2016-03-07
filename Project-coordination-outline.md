@@ -1,13 +1,17 @@
-`"In order to be familiar with mechanics of project coordination
-As a developer
-I would like to have a document that describes how:
-discussions are done
-decisions are made
-tools are used to track project items
-commits and accepts are made
-git flow recommendations
-roles are assigned to project members
-And I would like developers to follow it"`
+> In order to be familiar with mechanics of project coordination
+
+> As a developer
+
+> I would like to have a document that describes how:
+
+> * discussions are done
+* decisions are made
+* tools are used to track project items
+* commits and accepts are made
+* git flow recommendations
+* roles are assigned to project members
+
+> And I would like developers to follow it
 
 ### Developer Team meetings
 Apart from joining the usual AgileVentures standups, we have a weekly developer kickoff meeting just after the Atlantic standup at 16:45 UTC every Wednesday.
@@ -79,8 +83,8 @@ Once completed, a pull request should be submitted and the story should be updat
   $ bundle exec rake jasmine:ci
   ```
 
-  create a pull request to the main repository's develop branch
-  deploy (if a demo is necessary) on Heroku so that reviewers can view the change on a live site
+  * [create a pull request](how_to_submit_a_pull_request_on_github.md) to the main repository's develop branch
+  * deploy (if a demo is necessary) on Heroku so that reviewers can view the change on a live site
 
 5. When a pull request is submitted:
 
