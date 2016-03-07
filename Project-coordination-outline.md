@@ -10,10 +10,10 @@ roles are assigned to project members
 And I would like developers to follow it"`
 
 ### Developer Team meetings
-Apart from joining the usual AgileVentures scrums, we have a weekly developer meeting just after the Americas scrum at 1800 UTC every Wednesday and an optional second weekly meeting at the same time on Saturday.
+Apart from joining the usual AgileVentures standups, we have a weekly developer kickoff meeting just after the Atlantic standup at 16:45 UTC every Wednesday.
 
-### Pivotal Tracker flow
-For any feature request, create an abstract story in the icebox with a clear user story attached to the description. For example:
+### Waffle flow
+For any feature request, create a github issue with a clear user story attached to the description. For example:
 
 > Title:
 > Image uploading on project description
@@ -21,7 +21,7 @@ For any feature request, create an abstract story in the icebox with a clear use
 > As a user,
 > So that I may have a better understanding of the project goals,
 > I would like to see images of the projects goals or accomplishments
-The story should be discussed with the client (Sam) and other developers in a scrum or developer meeting to ensure that the feature is in line with the project goals and direction.
+The story should be discussed with the project managers ([Sam](http://github.com/tansaku) and [Raoul](http://github.com/diraulo)) and other developers in a standup or developer meeting to ensure that the feature is in line with the project goals and direction.
 
 Following the discussion, a clear acceptance criteria should now be defined on the story, and if necessary, the story should be split into smaller (preferably independent) stories:
 
@@ -36,16 +36,11 @@ Following the discussion, a clear acceptance criteria should now be defined on t
 > - images should also be rendered in the preview of the description
 It is up to the client to prioritize the story and move it into the backlog when he feels the feature needs to be implemented
 
-Stories in the backlog should then be estimated in a developer meeting. At this point, the story is estimated and ready to begin.
+Stories (rather than chores or bugfixes) in the backlog should then be estimated in a developer meeting. At this point, the story is estimated and ready to begin.
 
 All members are free to start the story and begin pair programming (see Git flow)
 
-Once completed, a pull request should be submitted and the story should be updated with a link to the pull request on GitHub, do not click finish on the story. It is the project or technical lead's responsibility to click finish/deliver on any of the Pivotal stories. The client is responsible for clicking accept.
-
-
-Note: if the acceptance criteria of the story changes significantly during the course of development (for example, if Mercury's native interface doesn't support png), the story must go through the entire process again. For more information about how stories are created and accepted, refer to this document.
-Other Pivotal Story Types
-TODO
+Once completed, a pull request should be submitted and the story should be updated with a link to the pull request on GitHub, do not click finish on the story. 
 
 ### Git flow:
 
@@ -67,10 +62,7 @@ TODO
   $ git checkout -b my-story-name
   ```
 
-3. Developers that wish to collaborate on that story should:
-
-  - communicate with the story owner and request a pair programming session, if that is not possible, try to negotiate offline pong
-  - mark themselves as additional owners on the Pivotal Tracker story after contributing to the solution
+3. Developers that wish to collaborate on that story should communicate with the story owner and request a pair programming session, if that is not possible, try to negotiate offline pong
 
 4. When the story is complete:
 
@@ -94,5 +86,5 @@ TODO
 
   the story enters a discussion stage, where other members and story owners will review the code and collaborate to improve the implementation through comments.
 
-6. When the pulled request story has reached a consensus between other members the project or technical lead will merge the story.
+6. The project managers will take the final decision about when to merge the story.
 
