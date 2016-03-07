@@ -1,5 +1,7 @@
 ## Agile Ventures Wiki
 
+# BEING MOVED TO https://github.com/AgileVentures/WebsiteOne/tree/develop/docs 
+
 ### Project overview
 * [[Project Mission, Goals and Vision]]
     * [[Project wishlist]]
