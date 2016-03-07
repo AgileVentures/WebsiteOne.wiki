@@ -1,1 +1,1 @@
-Agile Ventures footer
+Wiki being migrated to https://github.com/AgileVentures/WebsiteOne/tree/develop/docs 
