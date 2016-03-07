@@ -10,7 +10,7 @@
 - Tools for online collaboration
 
 ### Get involved
-To get involved please contact Sam Joseph <sam@agileventures.org> or tansaku on Skype or Thomas Ochman <thomas@nocebo.se> or thomasochman on Skype
+To get involved please contact Sam Joseph <sam@agileventures.org> or Thomas Ochman <thomas@agileventures.org>
 
 ### Resources
 ##### To get to know the different bits and pieces of the project, please acquaint yourself with it by using the following resources:
