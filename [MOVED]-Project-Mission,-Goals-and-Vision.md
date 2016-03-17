@@ -1,0 +1,1 @@
+This document has moved to https://github.com/AgileVentures/WebsiteOne/blob/develop/docs/mission_statement.md
