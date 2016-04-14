@@ -4,5 +4,5 @@ https://github.com/AgileVentures/WebsiteOne/blob/805_consolidate_documentation/d
 
 and ultimately will be at:
 
-https://github.com/AgileVentures/WebsiteOne/blob/docs/project_setup.md
+https://github.com/AgileVentures/WebsiteOne/blob/develop/docs/project_setup.md
 
