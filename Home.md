@@ -6,8 +6,5 @@ If you would like to suggest changes to the documentation, please open a pull re
 
 * [[Project wishlist]]
 
-### Getting involved
-* [[Development environment set up]]
-
 ### Literature and reference
 * [[Thoughts on integrating Pair Programming with BDD and TDD]]
