@@ -4,8 +4,6 @@
 
 * [[Project wishlist]]
 
-* [[Current staging servers]]
-
 ### Getting involved
 * [[Development environment set up]]
 
